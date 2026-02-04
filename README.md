@@ -2,6 +2,10 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Backend architecture planning
+
+See the detailed backend architecture and data model proposal for making the Mahalla site dynamic in [`docs/backend-architecture.md`](docs/backend-architecture.md).
+
 ## Available Scripts
 
 In the project directory, you can run:
